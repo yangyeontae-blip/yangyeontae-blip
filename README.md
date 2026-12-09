@@ -32,6 +32,14 @@
 
 [게임 해 보기](https://yangyeontae-blip.github.io/math/) · [저장소 보기](https://github.com/yangyeontae-blip/math)
 
+## 더 만든 것
+
+| 프로젝트 | 소개 |
+| :--- | :--- |
+| 📖 [베리의 숲 국어사전](https://berry-dictionary.vercel.app) | 초등 3학년이 국어사전 찾는 법을 놀이로 익히는 그림책 사전 ([저장소](https://github.com/yangyeontae-blip/berry-dictionary)) |
+| 🌱 [배움정원](https://yangyeontae-blip.github.io/learning-garden-grade3/) | 2022 개정 교육과정과 연결한 초등 3학년 9개 교과 학습자료 ([저장소](https://github.com/yangyeontae-blip/learning-garden-grade3)) |
+| 📝 [hangeul-gosu](https://github.com/yangyeontae-blip/hangeul-gosu) | 한글(HWPX) 문서를 AI로 만들고 점검하는 오픈소스 도구. 원작자 [yoorrard](https://github.com/yoorrard/hangeul-gosu)의 저장소를 포크해 사용합니다 |
+
 ## 연구와 현장
 
 | 영역 | 기록 |
